@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DropLedger 技术支持 · Support</title>
+  <style>
+    :root { --ink:#12211C; --muted:#7B8A80; --gold:#9A7A1E; --green:#1B6B4B; --line:#DED7C4; --paper:#F5F1E5; --card:#FFFDF5; }
+    * { box-sizing:border-box; }
+    body { font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC",sans-serif; line-height:1.7; max-width:720px; margin:0 auto; padding:40px 20px 60px; color:var(--ink); background:var(--paper); }
+    h1 { font-family:Georgia,"Songti SC",serif; font-size:26px; font-weight:800; margin:0 0 4px; }
+    h2 { font-size:16.5px; font-weight:700; margin:28px 0 6px; }
+    .sub { color:var(--muted); font-size:14px; margin:0 0 8px; }
+    p, li { font-size:14.5px; }
+    ol, ul { padding-left:20px; }
+    li { margin:6px 0; }
+    a { color:var(--gold); text-decoration:none; font-weight:600; }
+    .box { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px 18px; margin:22px 0; }
+    code { background:#EDE6D5; border-radius:4px; padding:1px 4px; font-size:13px; }
+    footer { margin-top:36px; font-size:13px; color:#8C9C91; border-top:1px solid var(--line); padding-top:16px; }
+    @media (prefers-color-scheme: dark) {
+      body { background:#0E1512; color:#EDE8D9; --muted:#8C9C91; --line:#2A362F; --card:#16211C; }
+      .box { background:#16211C; }
+      code { background:#1E2A24; }
+    }
+  </style>
+</head>
+<body>
+  <h1>DropLedger 技术支持</h1>
+  <p class="sub">空投成本账本 · 需要 iOS 17 或更高版本 · 支持 iPhone</p>
+
+  <h2>怎么记第一笔账？</h2>
+  <ol>
+    <li>在「账本」页右下角点「新建空投项目」，填项目名、选链、选状态。</li>
+    <li>进入项目页，点「记 Gas / 成本」或「记领取奖励」，填金额（USD）、日期与备注。</li>
+    <li>领到空投后，用「记领取奖励」把价值记进去，净收益与 ROI 会立刻更新。</li>
+  </ol>
+
+  <h2>回本是怎么算的？</h2>
+  <p>回本 = 已领奖励 ≥ 投入的 Gas / 手续费。项目状态为「归档」的不计入回本统计；「已发币」仍计入，方便看破发项目还差多少。</p>
+
+  <h2>免费版有什么限制？</h2>
+  <ul>
+    <li>最多 <strong>2 个项目</strong>、<strong>3 个钱包</strong>。</li>
+    <li>逐项目回本分析、CSV 导出为 Pro 功能。</li>
+    <li>Pro 是一次性买断（<code>com.qgg.dropledger.pro.lifetime</code>），没有订阅、不会自动续费，支持家人共享。</li>
+  </ul>
+
+  <h2>换了手机 / 重装了 App，账本还在吗？</h2>
+  <p>数据只存在本机，卸载 App 会一起删除。想留档请在「设置 › 数据 › 导出 CSV 账本」存一份，或者用 iPhone 的系统备份（iCloud 备份 / 电脑备份）恢复整机数据。</p>
+
+  <h2>买的 Pro 没了怎么办？</h2>
+  <p>用同一个 Apple ID 登录 App Store，打开「Pro」页或任意付费墙，点「恢复购买」即可，不需要重复付费。</p>
+
+  <h2>CSV 打开是乱码？</h2>
+  <p>导出的 CSV 是带 BOM 的 UTF-8，Excel、Numbers、WPS 双击都应该正常。若用某些在线工具打开出现乱码，请选择「UTF-8」编码导入。</p>
+
+  <h2>需要填私钥或连接钱包吗？</h2>
+  <p><strong>永远不需要。</strong>钱包页只填标签和公开地址，App 不连接钱包、不请求签名、不读取余额。任何要求你在 DropLedger 里输入私钥或助记词的说法都是假的。</p>
+
+  <div class="box">
+    <strong>还没解决？</strong><br>
+    写信到 <a href="mailto:gegesuiyuan@gmail.com?subject=DropLedger%20Support">gegesuiyuan@gmail.com</a>，或在 X 上找 <a href="https://x.com/Qgg1688">@Qgg1688</a>。请附上 iOS 版本与 App 版本（设置页可见），方便定位问题。
+  </div>
+
+  <footer>© 2026 DropLedger · <a href="index.html">返回首页</a> · <a href="privacy-policy.html">隐私政策</a></footer>
+</body>
+</html>

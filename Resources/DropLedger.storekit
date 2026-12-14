@@ -1,0 +1,43 @@
+{
+  "identifier" : "C4D9A71E",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+    {
+      "displayPrice" : "0.99",
+      "familyShareable" : true,
+      "internalID" : "9031266481",
+      "localizations" : [
+        {
+          "description" : "解锁不限数量的空投项目与钱包、CSV 账本导出，以及逐项目回本分析",
+          "displayName" : "DropLedger Pro 终身版",
+          "locale" : "zh_CN"
+        },
+        {
+          "description" : "Unlock unlimited airdrop projects and wallets, CSV ledger export and per-project breakeven analytics",
+          "displayName" : "DropLedger Pro Lifetime",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "com.qgg.dropledger.pro.lifetime",
+      "referenceName" : "DropLedger Pro Lifetime",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_failTransactionsEnabled" : false,
+    "_locale" : "zh_CN",
+    "_storefront" : "CHN",
+    "_storeKitErrors" : [
+
+    ]
+  },
+  "subscriptionGroups" : [
+
+  ],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}

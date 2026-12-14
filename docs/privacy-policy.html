@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DropLedger 隐私政策 · Privacy Policy</title>
+  <style>
+    :root { --ink:#12211C; --muted:#7B8A80; --gold:#9A7A1E; --green:#1B6B4B; --line:#DED7C4; --paper:#F5F1E5; --card:#FFFDF5; }
+    * { box-sizing:border-box; }
+    body { font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC",sans-serif; line-height:1.7; max-width:720px; margin:0 auto; padding:40px 20px 60px; color:var(--ink); background:var(--paper); }
+    h1 { font-family:Georgia,"Songti SC",serif; font-size:26px; font-weight:800; margin:0 0 4px; }
+    h2 { font-size:17px; font-weight:700; margin:30px 0 8px; }
+    .sub { color:var(--muted); font-size:14px; margin:0 0 8px; }
+    p, li { font-size:14.5px; }
+    ul { padding-left:20px; }
+    li { margin:5px 0; }
+    a { color:var(--gold); text-decoration:none; font-weight:600; }
+    code { background:#EDE6D5; border-radius:4px; padding:1px 4px; font-size:13px; }
+    footer { margin-top:36px; font-size:13px; color:#8C9C91; border-top:1px solid var(--line); padding-top:16px; }
+    @media (prefers-color-scheme: dark) {
+      body { background:#0E1512; color:#EDE8D9; --muted:#8C9C91; --line:#2A362F; }
+      code { background:#1E2A24; }
+    }
+  </style>
+</head>
+<body>
+  <h1>DropLedger 隐私政策</h1>
+  <p class="sub">最后更新：2026 年 12 月 14 日 · 适用于 iOS 应用 DropLedger</p>
+
+  <p>DropLedger 是一本完全在本机运行的空投成本账本。一句话版本：<strong>DropLedger 不收集、不上传、不共享你的任何数据，也不需要你的私钥。</strong>下面把这句话说清楚。</p>
+
+  <h2>1. 我们不收集什么</h2>
+  <ul>
+    <li>没有账号系统：不需要注册、登录，也不收集姓名、手机号、邮箱。</li>
+    <li>没有分析 SDK：不接入第三方统计、崩溃上报、广告或归因服务。</li>
+    <li>没有广告标识符：不读取 IDFA，不做跨 App 追踪。</li>
+    <li>没有服务器：DropLedger 不向我们的服务器发送任何内容，因为我们没有这样的服务器。</li>
+  </ul>
+
+  <h2>2. 存在你手机上的数据</h2>
+  <ul>
+    <li>项目、流水、打卡任务、钱包标签与公开地址，全部保存在应用的本地存储（<code>UserDefaults</code>）里。</li>
+    <li>Pro 购买状态由 App Store（StoreKit）在你设备上校验，我们看不到你的支付信息。</li>
+    <li>卸载 App 后，这些本地数据会随 App 一起被系统删除。需要留档请先用「导出 CSV」存一份。</li>
+  </ul>
+
+  <h2>3. 关于钱包地址与私钥</h2>
+  <p>DropLedger 只保存你自己填写的<strong>钱包标签与公开地址</strong>。它不连接任何钱包、不请求签名、不读取链上余额，也没有任何地方可以输入私钥或助记词。公开地址本身是链上公开信息，但即便如此，它也只在你的手机上，不会被上传。</p>
+
+  <h2>4. 网络与第三方</h2>
+  <p>应用本体不发起任何网络请求，不加载远程脚本或图片。你在「设置」或关于页点击 <a href="https://x.com/Qgg1688">@Qgg1688</a>、隐私政策、技术支持时，页面会在系统提供的 Safari 视图中打开，这些网站有自己的隐私政策。</p>
+
+  <h2>5. CSV 导出</h2>
+  <p>导出功能在设备本地生成一个 CSV 文件，<strong>不会上传</strong>；只有在你点击分享后，系统面板把它交给你选择的目标（文件、邮件、微信等）。发到哪里由你决定。</p>
+
+  <h2>6. 权限</h2>
+  <p>DropLedger 不申请相册、相机、麦克风、通讯录、位置、通知或跟踪权限。分享 CSV 用的是系统分享面板，不需要额外权限。</p>
+
+  <h2>7. 儿童隐私</h2>
+  <p>DropLedger 不收集任何人的数据，因此也不收集儿童的数据。应用分级为 4+。</p>
+
+  <h2>8. 你的选择</h2>
+  <ul>
+    <li>删除某个项目：在项目详情页底部选「删除项目」，它的流水与打卡任务会一起删掉。</li>
+    <li>清空全部数据：设置 › 数据 › 清空全部账本。</li>
+    <li>完全移除：卸载 DropLedger 即可。</li>
+  </ul>
+
+  <h2>9. 政策更新</h2>
+  <p>若未来版本引入会改变上述行为的功能（例如可选的 iCloud 同步），我们会在应用内明确提示，并在此之前更新本页面。</p>
+
+  <h2>10. 联系我们</h2>
+  <p>任何隐私相关的问题：<a href="mailto:gegesuiyuan@gmail.com">gegesuiyuan@gmail.com</a>，或通过 X 私信 <a href="https://x.com/Qgg1688">@Qgg1688</a>。</p>
+
+  <footer>© 2026 DropLedger · <a href="index.html">返回首页</a> · <a href="support.html">技术支持</a></footer>
+</body>
+</html>

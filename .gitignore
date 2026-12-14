@@ -1,0 +1,8 @@
+.DS_Store
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+DropLedger.xcodeproj/
+DropLedger.xcworkspace/
+.github/workflows/

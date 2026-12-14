@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DropLedger · 空投成本账本</title>
+  <style>
+    :root { --ink:#12211C; --muted:#7B8A80; --gold:#9A7A1E; --green:#1B6B4B; --line:#DED7C4; --paper:#F5F1E5; --card:#FFFDF5; }
+    * { box-sizing:border-box; }
+    body { font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC",sans-serif; line-height:1.65; max-width:720px; margin:0 auto; padding:40px 20px 60px; color:var(--ink); background:var(--paper); }
+    h1 { font-family:Georgia,"Songti SC",serif; font-size:30px; font-weight:800; margin:0 0 6px; letter-spacing:.4px; }
+    .sub { color:var(--muted); font-size:15px; margin:0 0 26px; }
+    .badge { display:inline-block; background:#E3EFE7; color:#14513A; border-radius:999px; padding:3px 10px; font-size:12px; font-weight:700; margin-bottom:14px; letter-spacing:.3px; }
+    a.card { display:block; text-decoration:none; background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px 20px; margin-bottom:14px; color:var(--ink); }
+    a.card strong { display:block; font-size:17px; margin-bottom:4px; }
+    a.card span { font-size:14px; color:var(--muted); }
+    ul.features { padding-left:18px; font-size:14.5px; color:#33453D; }
+    ul.features li { margin:6px 0; }
+    .note { font-size:13px; color:var(--muted); border-left:3px solid var(--gold); padding:2px 0 2px 12px; margin:22px 0; }
+    footer { margin-top:32px; font-size:13px; color:#8C9C91; border-top:1px solid var(--line); padding-top:16px; }
+    footer a { color:var(--gold); text-decoration:none; font-weight:600; }
+    @media (prefers-color-scheme: dark) {
+      body { background:#0E1512; color:#EDE8D9; --muted:#8C9C91; --line:#2A362F; --card:#16211C; }
+      a.card { background:#16211C; color:#EDE8D9; }
+      ul.features { color:#C2CCBF; }
+      .badge { background:#1B2A22; color:#7EE0A2; }
+      .note { color:#8C9C91; }
+    }
+  </style>
+</head>
+<body>
+  <span class="badge">iOS 17+ · 全本地 · 不连接钱包</span>
+  <h1>DropLedger</h1>
+  <p class="sub">空投成本账本：记下每个项目的 Gas 与领到的奖励，算清楚到底回本没有。</p>
+
+  <ul class="features">
+    <li><strong>项目账本</strong>：按项目记 Gas / 手续费与领取奖励，实时算投入、已领、净收益、ROI 与回本进度。</li>
+    <li><strong>打卡任务</strong>：每日 / 每周 / 一次性任务，到期在项目卡上亮起来，点一下就打上。</li>
+    <li><strong>钱包花名册</strong>：只记标签与公开地址，主力 / 小号 / 测试分组，能看到每个钱包的投入与回收。</li>
+    <li><strong>CSV 导出（Pro）</strong>：带 BOM 的 UTF-8 账本，Excel / Numbers 双击就开。</li>
+    <li><strong>干净到底</strong>：不注册、不联网、不连接钱包、不需要私钥，所有数据只存在这台 iPhone 上。</li>
+  </ul>
+
+  <div class="note">DropLedger 不是钱包，也不读取链上余额。它只是一本你自己填的账：数字由你输入，结论由它来算。</div>
+
+  <a class="card" href="privacy-policy.html">
+    <strong>隐私政策</strong>
+    <span>DropLedger 处理（以及完全不处理）哪些数据</span>
+  </a>
+
+  <a class="card" href="support.html">
+    <strong>技术支持</strong>
+    <span>常见问题、免费额度、恢复购买与联系方式</span>
+  </a>
+
+  <footer>
+    © 2026 DropLedger · 作者 <a href="https://x.com/Qgg1688">@Qgg1688</a> · 支持邮箱 <a href="mailto:gegesuiyuan@gmail.com">gegesuiyuan@gmail.com</a>
+  </footer>
+</body>
+</html>
