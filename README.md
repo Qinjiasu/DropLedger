@@ -14,6 +14,11 @@
 | 支持邮箱 | gegesuiyuan@gmail.com |
 | 常驻入口 | `https://x.com/Qgg1688` |
 
+## 构建状态
+
+- GitHub Actions：`macos-15` 上 Xcode 16.4 的 Release 构建已通过（checkout → xcodebuild -version → brew install xcodegen → xcodegen generate → xcodebuild build），见 [Actions](https://github.com/Qinjiasu/DropLedger/actions)。
+- GitHub Pages：<https://qinjiasu.github.io/DropLedger/>（首页）、[隐私政策](https://qinjiasu.github.io/DropLedger/privacy-policy.html)、[技术支持](https://qinjiasu.github.io/DropLedger/support.html)。
+
 ## 快速开始
 
 ```bash
